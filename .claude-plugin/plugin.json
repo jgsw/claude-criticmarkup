@@ -1,6 +1,6 @@
 {
   "name": "criticmarkup-review",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Review CriticMarkup suggestions in a Markdown file from a pane beside the chat: see each change in context and accept or reject it.",
   "author": { "name": "James Wilson" },
   "license": "Apache-2.0",

@@ -20,8 +20,9 @@ const currentAtom = atom({ plugin: 'criticmarkup-review', key: 'current' } as co
 const showAllAtom = atom({ plugin: 'criticmarkup-review', key: 'showAll' } as const, false, { shape: 'showAll-1' })
 
 const GUIDE = [
-  'CriticMarkup review: when the person asks you to mark up, copy-edit, comment on or suggest changes to a Markdown draft,',
-  'write your suggestions into the file itself as CriticMarkup rather than rewriting the text:',
+  'CriticMarkup review: when the person asks you to proofread, copy-edit, edit, revise, tighten, mark up, comment on, review',
+  'or suggest changes to a Markdown draft of prose (an essay, paper, chapter, letter, reference or notes; not code, configuration or a project README),',
+  'write your suggestions into the file itself as CriticMarkup rather than rewriting the text, unless they ask you to change the text directly:',
   '{++insert++}, {--delete--}, {~~old~>new~~}, {==highlight==} and {>>comment<<}.',
   'Put a short reason straight after a change where it helps, as in {~~old~>new~~}{>>why<<}.',
   'Keep each change small and local, so it can be accepted or rejected on its own; never nest markup or put it inside code blocks or front matter,',

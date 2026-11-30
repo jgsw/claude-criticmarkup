@@ -30,9 +30,11 @@ In the Claude desktop app, where `/plugin` does not run: click **+** next to the
 
 ## Using it
 
-- **Mark up a draft**: ask Claude to "mark up", "copy-edit" or "suggest changes to" a Markdown
-  file. The mod tells Claude to write its suggestions as CriticMarkup with a short reason after
-  each, and the pane opens on the file when Claude has edited it.
+- **Mark up a draft**: ask Claude to proofread, copy-edit, edit, revise, tighten, mark up,
+  review or suggest changes to a Markdown draft of prose. The mod tells Claude to write its
+  suggestions as CriticMarkup with a short reason after each (unless you ask it to change the
+  text directly), and the pane opens on the file when Claude has edited it. Code, configuration
+  and project READMEs are left to Claude's normal editing.
 - **Open a file yourself**: `/critic path/to/draft.md` (relative to the session's folder, absolute,
   or starting `~/`). `/critic` on its own reopens the pane, or lists the Markdown files in the
   session's folder that hold suggestions.
