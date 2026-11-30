@@ -1,0 +1,8 @@
+CriticMarkup review for Claude Code
+Copyright 2026 James Wilson
+
+The CriticMarkup parser (hooks/core.ts) is taken from CriticMarkup Tracked Changes
+for Visual Studio Code (https://github.com/jgsw/vscode-criticmarkup), itself derived
+from vscode-criticmarkup by Johan Löwenström (https://github.com/jloow/vscode-criticmarkup),
+as forked by Ruben van de Ven (https://github.com/rubenvandeven/vscode-criticmarkup),
+all licensed under the Apache License, Version 2.0.

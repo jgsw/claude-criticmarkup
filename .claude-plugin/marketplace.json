@@ -1,0 +1,6 @@
+{
+  "name": "claude-criticmarkup",
+  "description": "Review CriticMarkup tracked changes in Markdown drafts from a pane in Claude Code.",
+  "owner": { "name": "James Wilson" },
+  "plugins": [{ "name": "criticmarkup-review", "source": "./" }]
+}

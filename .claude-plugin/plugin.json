@@ -1,0 +1,10 @@
+{
+  "name": "criticmarkup-review",
+  "version": "0.2.0",
+  "description": "Review CriticMarkup suggestions in a Markdown file from a pane beside the chat: see each change in context and accept or reject it.",
+  "author": { "name": "James Wilson" },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/jgsw/claude-criticmarkup",
+  "keywords": ["criticmarkup", "markdown", "track-changes", "review", "writing"],
+  "types": "./types/index.d.ts"
+}
